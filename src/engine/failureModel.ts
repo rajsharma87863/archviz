@@ -70,7 +70,10 @@ export function calculateSystemReliability(
   }
   
   // Check for single points of failure in the edge graph
-  const _criticalPaths = findSinglePointsOfFailure(nodes, edges);
+  const criticalPaths = findSinglePointsOfFailure(nodes, edges);
+  if (criticalPaths.length > 0) {
+    reliability *= Math.pow(0.95, criticalPaths.length);
+  }
   
   return Math.max(0, Math.min(1, reliability));
 }

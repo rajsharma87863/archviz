@@ -197,7 +197,7 @@ export default function TemplateChooserPage({ onLaunch, onBack }: TemplateChoose
                   >
                     <div className="tc-card-header">
                       <div className={`tc-card-icon ${template.id}`}>
-                        <Icon size={22} strokeWidth={1.5} />
+                        <Icon size={22} />
                       </div>
                       <ArrowRight size={14} className="tc-card-arrow" />
                     </div>
@@ -249,7 +249,7 @@ export default function TemplateChooserPage({ onLaunch, onBack }: TemplateChoose
                     }}
                   >
                     <div className={`tc-starter-icon`}>
-                      <Icon size={20} strokeWidth={1.5} />
+                      <Icon size={20} />
                     </div>
                     <div className="tc-starter-text">
                       <span className="tc-starter-name">{template.name}</span>
